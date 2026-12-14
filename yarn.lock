@@ -174,7 +174,7 @@ fs.realpath@^1.0.0:
 
 fsevents@~2.3.2:
   version "2.3.3"
-  resolved "https://registry.npmjs.org/fsevents/-/fsevents-2.3.3.tgz"
+  resolved "https://registry.yarnpkg.com/fsevents/-/fsevents-2.3.3.tgz#cac6407785d03675a2a5e1a5305c697b347d90d6"
   integrity sha512-5xoDfX+fL7faATnagmWPpbFtwh/R77WmMMqqHGS65C3vvB0YHrgF+B1YmZ3441tMj5n63k0212XNoJwzlhffQw==
 
 get-caller-file@^2.0.5:
@@ -268,13 +268,6 @@ js-yaml@^4.1.0:
   integrity sha512-wpxZs9NoxZaJESJGIZTyDEaYpl0FKSA+FB9aJiyemKhMwkxQg63h4T1KJgUGHpTqPDNRcmmYLugrRjJlBtWvRA==
   dependencies:
     argparse "^2.0.1"
-
-liteapi-node-sdk@^3.0.4, liteapi-node-sdk@^3.2.0:
-  version "3.2.0"
-  resolved "https://registry.npmjs.org/liteapi-node-sdk/-/liteapi-node-sdk-3.2.0.tgz"
-  integrity sha512-pPb0u4cuecbLPnN0IqNcOL8M2PM0gG8kTlf0mhcMaF+84WDthF6QWv3iEp6CuuG/1fuVgsbYk6MpUIyWnmOocw==
-  dependencies:
-    liteapi-node-sdk "^3.0.4"
 
 locate-path@^6.0.0:
   version "6.0.0"
